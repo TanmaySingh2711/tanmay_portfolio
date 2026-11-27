@@ -8,7 +8,7 @@ export function Certifications() {
   const { certifications } = portfolioData;
 
   return (
-    <Section id="certifications">
+    <Section id="certifications" className="bg-muted/30">
       <SectionHeading>Certifications</SectionHeading>
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         {certifications.map((cert) => (

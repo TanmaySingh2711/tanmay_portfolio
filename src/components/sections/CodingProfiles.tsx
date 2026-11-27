@@ -30,7 +30,7 @@ export function CodingProfiles() {
   ];
 
   return (
-    <Section id="coding-profiles">
+    <Section id="coding-profiles" className="bg-muted/30">
       <SectionHeading>Coding Profiles</SectionHeading>
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
         {profiles.map((profile) => (

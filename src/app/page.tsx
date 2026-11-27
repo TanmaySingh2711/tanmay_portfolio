@@ -6,6 +6,7 @@ import { Education } from "@/components/sections/Education";
 import { Skills } from "@/components/sections/Skills";
 import { Projects } from "@/components/sections/Projects";
 import { CodingProfiles } from "@/components/sections/CodingProfiles";
+import { Publications } from "@/components/sections/Publications";
 import { Hackathons } from "@/components/sections/Hackathons";
 import { Certifications } from "@/components/sections/Certifications";
 import { Courses } from "@/components/sections/Courses";
@@ -21,6 +22,7 @@ export default function Home() {
         <Education />
         <Skills />
         <Projects />
+        <Publications />
         <CodingProfiles />
         <Hackathons />
         <Certifications />

@@ -1,7 +1,7 @@
 export const portfolioData = {
   personal: {
     name: "Tanmay Singh",
-    title: "Aspiring AI Engineer",
+    title: "AI Engineer",
     siteUrl: "https://tanmayportfolio-five.vercel.app",
     phone: "+91 8860028629",
     email: "tanmaysingh8970@gmail.com",
@@ -15,7 +15,7 @@ export const portfolioData = {
       "Final-year B.E. student in Artificial Intelligence and Data Science who builds AI software that solves practical problems. Skilled in Python, machine learning, deep learning, computer vision, and web development. Seeking an entry-level AI Engineer role.",
   },
   about: [
-    "I am an aspiring AI Engineer who builds AI software that solves practical problems, working mainly in Python along with TypeScript, JavaScript, and SQL.",
+    "I build AI software that solves practical problems, working mainly in Python along with TypeScript, JavaScript, and SQL.",
     "I am skilled in machine learning, deep learning, computer vision, and web development. I also build with generative and agentic AI, using RAG, FAISS, Sentence-Transformers, Ollama, and AI agents.",
     "My projects include a local RAG assistant that answers questions on research papers with page-level citations, reaching 97.1% answer accuracy on a 68-question test set; an AI buyer agent that completes Razorpay test payments with human approval above Rs. 3,000; a reinforcement learning agent that finds bugs in a Mario-style game on its own; and a hand-gesture game controller with 99.0% test accuracy.",
   ],
@@ -111,6 +111,17 @@ export const portfolioData = {
         "On a real paper, raised correct answers from 65% to over 90%, and the top-ranked right passage from 44.4% to 83.3%.",
         "Flask web app with streamed answers, chat history, and offline OCR, answering in about 1 to 1.5 seconds.",
       ],
+    },
+  ],
+  publications: [
+    {
+      title: "Glitch Hunter: Autonomous Game Testing Using Reinforcement Learning",
+      authors: ["Aryan Kumar", "Suman G", "Tanmay Singh", "Pavana H"],
+      venue: "IOSR Journal of Computer Engineering (IOSR-JCE)",
+      details: "Vol. 28, Issue 6, Ser. I, pp. 42-49",
+      year: "2026",
+      paperUrl: "/publications/glitch-hunter-iosr-jce-2026.pdf",
+      certificateUrl: "/certificates/glitch-hunter-publication-iosr-jce.pdf",
     },
   ],
   hackathons: [
