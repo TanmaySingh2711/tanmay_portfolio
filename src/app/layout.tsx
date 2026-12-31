@@ -22,6 +22,7 @@ export const metadata: Metadata = {
   keywords: [
     "Tanmay Singh",
     "AI Engineer",
+    "Data Analyst",
     "Machine Learning",
     "Computer Vision",
     "Generative AI",

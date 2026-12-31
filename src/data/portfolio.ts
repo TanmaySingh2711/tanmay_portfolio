@@ -1,7 +1,7 @@
 export const portfolioData = {
   personal: {
     name: "Tanmay Singh",
-    title: "AI Engineer",
+    title: "AI Engineer & Data Analyst",
     siteUrl: "https://tanmayportfolio-five.vercel.app",
     phone: "+91 8860028629",
     email: "tanmaysingh8970@gmail.com",
@@ -15,13 +15,13 @@ export const portfolioData = {
       { label: "Data Resume", url: "/resume-data.pdf" },
     ],
     summary:
-      "Final-year B.E. student in Artificial Intelligence and Data Science who builds AI software that solves practical problems. Skilled in Python, machine learning, deep learning, computer vision, and web development. Seeking an entry-level AI Engineer role.",
+      "Final-year B.E. student in Artificial Intelligence and Data Science who builds LLM, agentic AI, and machine learning applications, and turns raw data into clear findings with SQL, Python, and Power BI. Seeking internship and entry-level roles in AI and data.",
   },
   about: [
-    "I build AI software that solves practical problems, working mainly in Python along with SQL, TypeScript, and JavaScript.",
-    "I am skilled in machine learning, deep learning, computer vision, and web development. I also build with generative and agentic AI, using RAG, FAISS, Sentence-Transformers, Ollama, and AI agents, and I analyze data with Pandas, MySQL, and Power BI.",
-    "My projects include a local RAG assistant that answers questions on research papers with page-level citations, reaching 97.1% answer accuracy on a 68-question test set; an AI buyer agent that completes Razorpay test payments with human approval above Rs. 3,000; a reinforcement learning agent that finds bugs in a Mario-style game on its own; and a hand-gesture game controller with 99.0% test accuracy.",
-    "I have also built three data analysis projects: a MySQL analysis of e-commerce sales, a Power BI dashboard for 20 retail stores, and a Python study of why telecom customers leave.",
+    "I work on both AI and data. I build LLM, agentic AI, and machine learning applications, and I analyze data to answer business questions.",
+    "On the AI side, I built a local RAG assistant that answers questions on research papers with 97.1% accuracy on a 68-question test set, an AI shopping agent with secure Razorpay test payments, a reinforcement learning agent that finds bugs in a Mario-style game, and a hand-gesture game controller with 99.0% test accuracy.",
+    "On the data side, I built a MySQL sales analysis with RFM customer segmentation, a Power BI dashboard that tracks targets for 20 retail stores, and a Python churn analysis of 7,043 telecom customers with statistical tests and a Logistic Regression model.",
+    "I also co-authored a paper on the bug-finding agent, Glitch Hunter, in the IOSR Journal of Computer Engineering. I am looking for internship and entry-level roles such as AI Engineer, ML Engineer, Generative AI, Data Analyst, Data Scientist, and Data Engineer.",
   ],
   education: [
     {
