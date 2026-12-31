@@ -26,6 +26,7 @@ export const metadata: Metadata = {
     "Computer Vision",
     "Generative AI",
     "RAG",
+    "Data Analysis",
     "Software Developer",
     "Portfolio",
     "Artificial Intelligence",

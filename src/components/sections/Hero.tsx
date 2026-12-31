@@ -21,14 +21,17 @@ export function Hero() {
 
           <div className="flex flex-col sm:flex-row items-start sm:items-center gap-6">
             <div className="flex flex-wrap items-center gap-3">
-              <a
-                href={personal.resume}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex h-12 items-center justify-center rounded-md bg-accent-red px-8 text-sm font-medium text-white shadow transition-colors hover:bg-accent-red/90 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-accent-red"
-              >
-                View Resume
-              </a>
+              {personal.resumes.map((resume) => (
+                <a
+                  key={resume.url}
+                  href={resume.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex h-12 items-center justify-center rounded-md bg-accent-red px-8 text-sm font-medium text-white shadow transition-colors hover:bg-accent-red/90 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-accent-red"
+                >
+                  {resume.label}
+                </a>
+              ))}
               <a
                 href="#projects"
                 className="inline-flex h-12 items-center justify-center rounded-md border border-border px-8 text-sm font-medium text-foreground transition-colors hover:border-accent-blue hover:text-accent-blue focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-accent-blue"

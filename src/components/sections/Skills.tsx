@@ -12,7 +12,7 @@ export function Skills() {
         {skills.map((skillGroup) => (
           <div
             key={skillGroup.category}
-            className="bg-card border border-border rounded-xl p-6 shadow-sm hover:shadow-md transition-all hover:-translate-y-1"
+            className="bg-card border border-border rounded-xl p-6 shadow-sm hover:shadow-md transition-all hover:-translate-y-1 md:max-lg:last:odd:col-span-2 lg:last:nth-[3n+1]:col-span-3"
           >
             <h3 className="text-xl font-semibold text-foreground mb-4 border-b border-border pb-2">
               {skillGroup.category}

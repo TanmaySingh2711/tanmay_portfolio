@@ -10,7 +10,8 @@
 |---|---|
 | Live portfolio | [tanmayportfolio-five.vercel.app](https://tanmayportfolio-five.vercel.app) |
 | This repository | [TanmaySingh2711/tanmay_portfolio](https://github.com/TanmaySingh2711/tanmay_portfolio) |
-| Resume | [public/resume.pdf](public/resume.pdf) |
+| AI resume | [public/resume-ai.pdf](public/resume-ai.pdf) |
+| Data resume | [public/resume-data.pdf](public/resume-data.pdf) |
 | GitHub profile | [TanmaySingh2711](https://github.com/TanmaySingh2711) |
 | LinkedIn | [tanmaysingh2711](https://www.linkedin.com/in/tanmaysingh2711/) |
 | GeeksforGeeks | [tanmaysiaq6p](https://www.geeksforgeeks.org/profile/tanmaysiaq6p) |
@@ -29,11 +30,11 @@
 
 ### Projects
 
-![Projects section with four project cards](docs/screenshot-projects.png)
+![Projects section with seven project cards](docs/screenshot-projects.png)
 
 ### Technical Skills
 
-![Technical Skills section grouped into six categories](docs/screenshot-skills.png)
+![Technical Skills section grouped into seven categories](docs/screenshot-skills.png)
 
 ### Mobile
 
@@ -48,7 +49,7 @@ The best preview is the live site: **[tanmayportfolio-five.vercel.app](https://t
 - [Website Sections](#website-sections)
 - [Tech Stack](#tech-stack)
 - [Featured Projects](#featured-projects)
-- [Resume](#resume)
+- [Resumes](#resumes)
 - [Certifications and Certificate Files](#certifications-and-certificate-files)
 - [Requirements](#requirements)
 - [Installation](#installation)
@@ -64,7 +65,7 @@ The best preview is the live site: **[tanmayportfolio-five.vercel.app](https://t
 
 ## Overview
 
-This is a single-page portfolio website. Visitors can read a short introduction, see my education and skills, browse my projects with links to their code, open my resume and certificates, and find my coding profiles and contact details.
+This is a single-page portfolio website. Visitors can read a short introduction, see my education and skills, browse my projects with links to their code, open my resumes and certificates, and find my coding profiles and contact details.
 
 It supports light and dark mode. The navigation bar scrolls smoothly to each section, and an underline slides to the link of the section you are reading.
 
@@ -76,10 +77,10 @@ The page shows these sections, in this order:
 
 | Section | What it shows |
 |---|---|
-| Hero | Name, title, short summary, **View Resume** and **View Projects** buttons, and GitHub / LinkedIn / email icons |
+| Hero | Name, title, short summary, **AI Resume**, **Data Resume**, and **View Projects** buttons, and GitHub / LinkedIn / email icons |
 | About | A few short paragraphs about me |
 | Education | Degree, college, location, years, and CGPA |
-| Technical Skills | The same six groups as the resume: languages, AI & ML, generative AI & agentic AI, frameworks & libraries, APIs & databases, and developer tools |
+| Technical Skills | Seven groups that combine the skills from both resumes: languages, AI & ML, generative AI & agentic AI, data analysis & visualization, frameworks & libraries, APIs & databases, and developer tools |
 | Projects | Project cards with a screenshot, the tech stack, five short highlights, and a **View on GitHub** button |
 | Coding Profiles | Links to GeeksforGeeks, HackerRank, and LeetCode |
 | Hackathons | Hackathon participation, each with a link to its certificate |
@@ -118,16 +119,20 @@ The website also generates its own SEO files with Next.js: page metadata, Open G
 
 | Project | Description | Main tech | Code |
 |---|---|---|---|
-| CNN-Based Gesture Controlled Pac-Man | Plays a Pac-Man-style game using hand gestures from the webcam, recognized by a CNN | Python, PyTorch, OpenCV, CUDA, Pygame | [GitHub](https://github.com/TanmaySingh2711/gesture-controlled-game) |
-| Glitch Hunter – AI Game Testing System | A reinforcement learning agent plays a game and a live dashboard shows the bugs it finds | Python, Stable-Baselines3, Gymnasium, Flask | [GitHub](https://github.com/TanmaySingh2711/glitch_hunter_project) |
+| Academic Research Assistant | Answers questions about research paper PDFs with page-level citations, running fully offline with RAG and a local LLM | Python, Flask, FAISS, Sentence-Transformers, Ollama | [GitHub](https://github.com/TanmaySingh2711/academic-research-assistant) |
 | Razorpay Agentic Commerce | An AI shopping assistant that completes purchases with approval checks and Razorpay test payments | TypeScript, Next.js, PostgreSQL, Gemini API, Razorpay API | [GitHub](https://github.com/TanmaySingh2711/razorpay-agentic-commerce) |
-| Academic Research Assistant | Answers questions about research paper PDFs with page-level citations, running fully offline with RAG and a local LLM | Python, RAG, FAISS, Ollama, Flask | [GitHub](https://github.com/TanmaySingh2711/academic-research-assistant) |
+| Glitch Hunter – AI Game Testing System | A reinforcement learning agent plays a game and a live dashboard shows the bugs it finds | Python, Stable-Baselines3, Gymnasium, Flask | [GitHub](https://github.com/TanmaySingh2711/glitch_hunter_project) |
+| CNN-Based Gesture Controlled Pac-Man | Plays a Pac-Man-style game using hand gestures from the webcam, recognized by a CNN | Python, PyTorch, OpenCV, CUDA, Pygame | [GitHub](https://github.com/TanmaySingh2711/gesture-controlled-game) |
+| E-commerce Sales Analysis | Cleans two years of synthetic online store data in MySQL and answers 15 business questions with SQL | MySQL, SQL, Python, GitHub Actions | [GitHub](https://github.com/TanmaySingh2711/ecommerce-sales-analysis) |
+| Retail Sales Dashboard | A 4-page Power BI report on sales, targets, and profit for 20 fictional retail stores | Power BI, DAX, Power Query, Python | [GitHub](https://github.com/TanmaySingh2711/retail-sales-dashboard) |
+| Customer Churn Analysis | Finds which telecom customers leave most often, using statistical tests and a Logistic Regression model | Python, Pandas, SciPy, scikit-learn, Seaborn | [GitHub](https://github.com/TanmaySingh2711/customer-churn-analysis) |
 
-## Resume
+## Resumes
 
-- File: [public/resume.pdf](public/resume.pdf)
-- On the website, the **View Resume** button in the Hero section opens `/resume.pdf` in a new tab.
-- To update it, replace `public/resume.pdf` with the new PDF (keep the same file name) and push.
+- AI roles: [public/resume-ai.pdf](public/resume-ai.pdf)
+- Data roles: [public/resume-data.pdf](public/resume-data.pdf)
+- On the website, the **AI Resume** and **Data Resume** buttons in the Hero section open these files in a new tab.
+- To update one, replace its PDF (keep the same file name) and push.
 
 ## Certifications and Certificate Files
 
@@ -229,7 +234,8 @@ src/
   data/portfolio.ts  All the website content
   lib/utils.ts       Small helper for combining class names
 public/
-  resume.pdf         Resume
+  resume-ai.pdf      Resume for AI roles
+  resume-data.pdf    Resume for data roles
   certificates/      Certificate PDFs
   projects/          Project screenshots shown on each project card
 .github/workflows/   CI workflow

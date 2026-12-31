@@ -4,6 +4,7 @@ import { Section } from "@/components/ui/Section";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { CardLink } from "@/components/ui/CardLink";
 import { FaGithub } from "react-icons/fa";
+import { cn } from "@/lib/utils";
 
 export function Projects() {
   const { projects } = portfolioData;
@@ -15,12 +16,17 @@ export function Projects() {
         {projects.map((project) => (
           <div
             key={project.name}
-            className="group flex flex-col overflow-hidden bg-card border border-border rounded-xl shadow-sm hover:shadow-md transition-all hover:-translate-y-1"
+            className="group flex flex-col overflow-hidden bg-card border border-border rounded-xl shadow-sm hover:shadow-md transition-all hover:-translate-y-1 lg:last:odd:col-span-2 lg:last:odd:mx-auto lg:last:odd:w-[calc(50%-1rem)]"
           >
             {/* The screenshots have different shapes, so each one is shown whole
-                inside a 16:9 frame. The frame colour matches their dark
-                backgrounds, so the spare space blends in. */}
-            <div className="relative aspect-video border-b border-border bg-[#07080c]">
+                inside a 16:9 frame. The frame colour matches the screenshot's
+                background, so the spare space blends in. */}
+            <div
+              className={cn(
+                "relative aspect-video border-b border-border",
+                project.lightImage ? "bg-white" : "bg-[#07080c]"
+              )}
+            >
               <Image
                 src={project.image}
                 alt={project.imageAlt}
